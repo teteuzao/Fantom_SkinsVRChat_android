@@ -1,5 +1,5 @@
-version=1.0.2
-apk=FantomSkinsVRChat_1.0.2.apk
-notes=versao 1.0.2 - correcao dos textos/icones da interface (estrelas de favorito, coracao de likes, separadores, acentos e "verificar atualizacao") e atualizacao de manutencao para validar o fluxo de atualizacao automatica pelo GitHub (manifesto, assinatura Ed25519, download com sha256 e instalacao); mantem busca de skins/avatares do VRChat, conta VRChat, contador de uso silencioso e o painel de status no PC.
-sha256=05d337787d704e90e63cb050d0d25f5a8c616b303b824f96ddc3f0541e0af1bc
-sig=GvmxwJfYJfUwKtJa2EbFQhXEfLj/lEV3lE1mDp7A6ERPhqfX18Zc+lpX9HBW5ACmZrktMoBowNpBcZ1e+FXeBA==
+version=1.0.3
+apk=FantomSkinsVRChat_1.0.3.apk
+notes=versao 1.0.3 - nova fonte Prismic (base publica do mundo Prismic's Avatar Search, com busca por nome/descricao, filtros de plataforma/tag/autor e aleatorios) e correcao do botao "carregar mais", que agora acrescenta apenas os avatares novos em vez de repetir a lista desde o inicio; selecao de fonte com espaco para o nome completo; mantem busca de skins/avatares do VRChat, conta VRChat, contador de uso silencioso e o painel de status no PC.
+sha256=0f9af2ddcf991e1d60d8a4d5014bc5435b41a8e152b4ecfd750b56ecf544fd03
+sig=8pLC5p3oieKupNm9iEqktf9WPndVRY2J4Y12blMS3i+NFlDuq7x7ofK2E+0Gk6lWZ1kl1PZtQK1QKzygN6zaCA==
