@@ -1,0 +1,5 @@
+version=1.0.0
+apk=FantomSkinsVRChat_1.0.0.apk
+notes=versao 1.0.0 - Fantom SkinsVRChat Android: busca de skins/avatares publicos do VRChat nas fontes AviSeek, VRCDB, NekoSuneVR, PAW, avtr.icu e avtrDB (todas as fontes com dedupe), filtros de plataforma/tag/autor/ordenacao, busca vazia aleatoria, busca inteligente (IA com sinonimos PT/EN e tolerancia a erro), favoritos com exportar JSON/CSV/links, catalogo local sincronizado, conta VRChat com login 2FA e sessao protegida no aparelho, amigos online/offline com busca e filtro, botao SKIN (lookup por fileId + semelhantes), avatar atual com status publico/privado e troca de avatar.
+sha256=e62feba2054689f73de26fb43593dbfd4f913085c55424c4879ca08108b47f11
+sig=3uYiflnuT16hgdU/buq3oPixpBE5evhEUT2NAkHr9jldEvhukOsryrs07yiIJo7kKa7iYsk6jPBh2EqefgAfAQ==
