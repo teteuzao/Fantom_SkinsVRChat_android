@@ -1,5 +1,5 @@
-version=1.0.1
-apk=FantomSkinsVRChat_1.0.1.apk
-notes=versao 1.0.1 - atualizacao de teste do sistema de atualizacao automatica pelo GitHub: checagem de versao no repositorio, validacao da assinatura Ed25519 do manifesto, download do APK com conferencia de sha256 e instalacao; contador de uso silencioso com painel no PC; correcoes de estabilidade.
-sha256=c6934261ecda48e57f45422279d42a25376cef12090a1d24935f1cb931f78ad9
-sig=9K8il9UxJwp4qd2rd2DTlT60s/8ammgQ8fnIIccXxXs7g6jIkwpblIy533hpbFViWvRrc1dc5zwpzdo8W5upCQ==
+version=1.0.2
+apk=FantomSkinsVRChat_1.0.2.apk
+notes=versao 1.0.2 - correcao dos textos/icones da interface (estrelas de favorito, coracao de likes, separadores, acentos e "verificar atualizacao") e atualizacao de manutencao para validar o fluxo de atualizacao automatica pelo GitHub (manifesto, assinatura Ed25519, download com sha256 e instalacao); mantem busca de skins/avatares do VRChat, conta VRChat, contador de uso silencioso e o painel de status no PC.
+sha256=05d337787d704e90e63cb050d0d25f5a8c616b303b824f96ddc3f0541e0af1bc
+sig=GvmxwJfYJfUwKtJa2EbFQhXEfLj/lEV3lE1mDp7A6ERPhqfX18Zc+lpX9HBW5ACmZrktMoBowNpBcZ1e+FXeBA==
