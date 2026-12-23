@@ -86,16 +86,7 @@ O app fala com as fontes públicas e com a API do VRChat usando a rede do aparel
   APK como único asset.
 - Nada é publicado sem o dono.
 
-### Contador de uso silencioso e painel
 
-- O app envia um ping anônimo ao Worker Cloudflare
-  `fantom-telemetry.mateusdeabreu084.workers.dev`: id aleatório `dev-`+32 hex salvo no
-  aparelho, versão do app, modelo do aparelho, versão do Android e API/SDK. Um ping
-  ao abrir e depois no máximo 1 por hora; falha é ignorada. Sem Worker configurado,
-  cai no contador diário do abacus (`teteuzao-fantom-android`).
-- O mesmo Worker alimenta um painel nativo para Windows (feito na pasta do projeto,
-  fora do repo público): cards de aparelhos/ativos e lista por aparelho; o PC aparece
-  como `PC x64` na mesma lista.
 
 ### Privacidade e segurança
 
