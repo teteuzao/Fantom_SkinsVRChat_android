@@ -1,5 +1,7 @@
 # Fantom SkinsVRChat — Android
 
+- link para PC: https://github.com/teteuzao/Fantom-SkinsVRChat/tree/main
+
 Repositório de distribuição e atualização do **Fantom SkinsVRChat para Android**.
 Aqui ficam apenas o APK assinado, o manifesto assinado, o alias de compatibilidade e
 este README. O código-fonte do app é privado e não fica neste repositório.
